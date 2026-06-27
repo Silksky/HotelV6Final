@@ -42,7 +42,6 @@ public class CheckinService {
 
     System.out.println("PASO 3");
 
-    // 👇 VALIDACIÓN CORRECTA SIN DTO
     try {
         habitacionClient.buscarHabitacionPorId(checkin.getIdHabitacion());
     } catch (feign.FeignException.NotFound e) {
